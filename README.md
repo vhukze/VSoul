@@ -18,21 +18,25 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </thead>
   <tbody>
     <tr>
-      <th scope="rowgroup" rowspan="5">广场</th>
+      <th scope="rowgroup" rowspan="6">广场</th>
       <td>广场 AI 评论</td>
-      <td>为前台广场帖子自动或按需生成评论草稿，跳过视频帖，支持刷新和手动发送。</td>
+      <td>为广场或地点列表的前台帖子自动或按需生成评论草稿，跳过视频帖。</td>
     </tr>
     <tr>
       <td>广场筛选</td>
-      <td>按发帖人性别筛选，可分别隐藏含图片的帖子、纯文字帖子和含视频的帖子。</td>
+      <td>按发帖人性别和帖子类型筛选，地点列表也适用。</td>
     </tr>
     <tr>
       <td>广场自动点赞</td>
-      <td>用广场右下角的「赞」按钮开启或暂停自动点赞。</td>
+      <td>用广场或地点列表右下角的「赞」按钮开启或暂停自动点赞。</td>
+    </tr>
+    <tr>
+      <td>去广告</td>
+      <td>隐藏广场、地点列表和瞬间评论区的广告卡片。</td>
     </tr>
     <tr>
       <td>显示详细发布时间</td>
-      <td>将广场和瞬间详情的时间统一显示为「详细发布时间 · 相对时间」，支持自定义详细时间格式。</td>
+      <td>将广场、帖子地点列表和瞬间详情的时间统一显示为「详细发布时间 · 相对时间」，支持自定义详细时间格式。</td>
     </tr>
     <tr>
       <td>评论和 @ 快捷回复</td>
@@ -61,7 +65,7 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </tbody>
   <tbody>
     <tr>
-      <th scope="rowgroup" rowspan="17">聊天</th>
+      <th scope="rowgroup" rowspan="18">聊天</th>
       <td>通过 ID 打开主页</td>
       <td>在聊天列表右上角点「+ → 打开用户主页」，输入用户 ID 即可跳转。</td>
     </tr>
@@ -80,6 +84,10 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
     <tr>
       <td>反安全消息</td>
       <td>将 Soul 标记为安全消息的长按菜单恢复为普通消息样式。</td>
+    </tr>
+    <tr>
+      <td>伪装语音时长</td>
+      <td>为新发私聊语音设置双方可见的固定或随机显示时长。</td>
     </tr>
     <tr>
       <td>消息复读</td>
