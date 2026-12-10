@@ -224,6 +224,13 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </tbody>
   <tbody>
     <tr>
+      <th>游戏</th>
+      <td>桌球辅助（高级）</td>
+      <td>在「游戏」开启后，仅在双方待击球时显示按最大力度保守估算的走球路线，对方球预测落袋时标红，游戏热更新后辅助线可能失效。</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
       <th scope="rowgroup" rowspan="3">自定义插件</th>
       <td>自定义插件</td>
       <td>可导入、管理 Java 脚本插件，并在模块内下载开发文档。</td>
