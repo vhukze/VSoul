@@ -18,7 +18,7 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </thead>
   <tbody>
     <tr>
-      <th scope="rowgroup" rowspan="7">广场</th>
+      <th scope="rowgroup" rowspan="9">广场</th>
       <td>广场 AI 评论</td>
       <td>为广场或地点列表的前台帖子自动或按需生成评论草稿，跳过视频帖。</td>
     </tr>
@@ -43,13 +43,25 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
       <td>在广场（含带距离或铭牌的帖子）、帖子地点列表和瞬间详情显示「详细发布时间 · 相对时间」，支持自定义时间格式。</td>
     </tr>
     <tr>
+      <td>显示作者注册天数</td>
+      <td>在广场帖子用户名后显示作者注册天数，支持自定义颜色。</td>
+    </tr>
+    <tr>
+      <td>显示帖子 IP 属地</td>
+      <td>在广场帖子时间旁显示 IP 属地，列表缺少属地时会为可见帖子补查。</td>
+    </tr>
+    <tr>
       <td>评论和 @ 快捷回复</td>
       <td>打开「评论和 @」时为可回复的评论生成建议，由你选择是否发送。</td>
     </tr>
     <tr>
-      <th>自动化</th>
+      <th scope="rowgroup" rowspan="2">自动化</th>
       <td>自动签到领币</td>
       <td>开启后，下次启动 Soul 自动检查并领取每日签到的 Soul 币，已签到则跳过。</td>
+    </tr>
+    <tr>
+      <td>自动灵魂匹配（高级）</td>
+      <td>设置目标人数和间隔后，使用免费次数在后台匹配，按已有设置打招呼，点击悬浮球查看进度、打开私聊或停止任务。</td>
     </tr>
   </tbody>
   <tbody>
@@ -69,7 +81,7 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </tbody>
   <tbody>
     <tr>
-      <th scope="rowgroup" rowspan="18">聊天</th>
+      <th scope="rowgroup" rowspan="19">聊天</th>
       <td>通过 ID 打开主页</td>
       <td>在聊天列表右上角点「+ → 打开用户主页」，输入用户 ID 即可跳转。</td>
     </tr>
@@ -96,6 +108,10 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
     <tr>
       <td>消息复读</td>
       <td>在聊天设置中可直接点选「关闭 / 右滑 / 长按 / 两种都开」，支持重发文字、图片、语音、表情包和骰子；表情缺少原生编号时按图片重发，默认关闭。</td>
+    </tr>
+    <tr>
+      <td>自定义骰子和猜拳</td>
+      <td>在「聊天」设置中开启后，点私聊原生骰子或猜拳，选择点数或手势后确认发送。</td>
     </tr>
     <tr>
       <td>防已读增强版</td>
@@ -226,7 +242,7 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
     <tr>
       <th>游戏</th>
       <td>桌球辅助（高级）</td>
-      <td>在「游戏」开启后，仅在双方待击球时显示按最大力度保守估算的走球路线，对方球预测落袋时标红，游戏热更新后辅助线可能失效。</td>
+      <td>显示双方瞄准时的预测走球路线和落袋提示，我方回合可能先碰对方球或提前碰黑八时标红。游戏热更新后可能失效。</td>
     </tr>
   </tbody>
   <tbody>
@@ -266,7 +282,7 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
     <tr>
       <th scope="rowgroup">排查问题</th>
       <td>注入状态与详细日志</td>
-      <td>在具体功能旁查看绿色或黄色注入标记，需要排查时可开启详细日志。</td>
+      <td>在功能旁查看注入状态，在「排查问题」查看模块完整性状态和恢复提示，或开启详细日志。</td>
     </tr>
   </tbody>
 </table>
