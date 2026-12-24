@@ -70,7 +70,11 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </tbody>
   <tbody>
     <tr>
-      <th scope="rowgroup" rowspan="3">个人主页</th>
+      <th scope="rowgroup" rowspan="4">个人主页</th>
+      <td>声音名片导入音频</td>
+      <td>在「个人主页」开启后，可在「我的声音名片」录音页点「从文件选择」，从手机文件夹选取 10–60 秒的音频，试听后手动保存。</td>
+    </tr>
+    <tr>
       <td>主页一键点赞</td>
       <td>批量点赞对方的帖子，可调间隔、查看进度并随时停止。</td>
     </tr>
@@ -85,9 +89,13 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </tbody>
   <tbody>
     <tr>
-      <th scope="rowgroup" rowspan="21">聊天</th>
+      <th scope="rowgroup" rowspan="22">聊天</th>
       <td>通过 ID 打开主页</td>
       <td>在聊天列表右上角点「+ → 打开用户主页」，输入用户 ID 即可跳转。</td>
+    </tr>
+    <tr>
+      <td>对话分组</td>
+      <td>在「聊天」开启后，列表顶部可横滑、新建、改名和删除自定义分组；长按会话可加入多个本机分组，分组沿用聊天壁纸、会话配色和原生按压样式，点按通过原生流程进入聊天。</td>
     </tr>
     <tr>
       <td>无限查看闪照</td>
@@ -202,7 +210,7 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
   </tbody>
   <tbody>
     <tr>
-      <th scope="rowgroup" rowspan="5">页面调整</th>
+      <th scope="rowgroup" rowspan="6">页面调整</th>
       <td>主页布局切换</td>
       <td>可跟随 Soul 默认布局，也可手动选新版或旧版。</td>
     </tr>
@@ -221,6 +229,10 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
     <tr>
       <td>隐藏我的页活动悬浮球</td>
       <td>阻止「我」页面的活动礼物图标出现。关闭后由 Soul 决定下次展示时间。</td>
+    </tr>
+    <tr>
+      <td>禁止未成年模式弹框</td>
+      <td>默认关闭，开启后阻止广场自动弹出「Soul未成年模式」介绍，保留身份验证和时长提醒。</td>
     </tr>
   </tbody>
   <tbody>
@@ -313,7 +325,7 @@ VSoul 是适用于 Android 版 Soul 的 LSPosed 模块，提供 AI 草稿、聊�
 
 ## 使用方式
 
-1. 安装 VSoul APK，在支持现代 libxposed API 的 LSPosed 中启用模块并勾选 Soul 作用域。
+1. 安装官方签名的 Soul 和 VSoul APK，在支持现代 libxposed API 的系统级 LSPosed 中启用模块并勾选 Soul 作用域。公开版不支持将模块嵌入重新签名的 Soul 安装包。
 2. 按上方的模块入口打开 VSoul 设置，按需开启功能。
 3. 使用 AI 功能前，在「AI 设置 → 生成模型」填写 API Key，可先点「测试连通性」验证当前填写的配置。测试会向模型服务发送一条简短消息。
 4. 内置插件可在「自定义插件」中启用，AI 助手默认用 `;` 触发，天气插件需在设置中填入和风天气 Host 和 API Key。
